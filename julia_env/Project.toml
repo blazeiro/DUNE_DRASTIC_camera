@@ -1,0 +1,5 @@
+[deps]
+DRASTIC = "60e558cc-ba3c-43f7-8dca-dfe9a2b8c4ad"
+
+[sources]
+DRASTIC = {rev = "master", url = "https://github.com/lmanzanillas/DRASTIC.git"}
